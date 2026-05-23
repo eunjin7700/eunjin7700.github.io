@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="장은진(Eunjin Jang)의 개인 포트폴리오 웹사이트입니다. 심플하고 세련된 웹 인터페이스를 제작합니다.">
+    <meta name="keywords" content="장은진, Eunjin Jang, eunjin7700, 포트폴리오, 프론트엔드, 웹디자인, Portfolio, Frontend, Web Design">
+    <meta name="author" content="장은진 (Eunjin Jang)">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://eunjin7700.github.io/">
+    <meta property="og:title" content="Eunjin Jang | Personal Portfolio">
+    <meta property="og:description" content="심플함과 프리미엄 감성을 담은 장은진의 포트폴리오 공간입니다.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&h=630&fit=crop">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Eunjin Jang | Personal Portfolio">
+    <meta property="twitter:description" content="심플함과 프리미엄 감성을 담은 장은진의 포트폴리오 공간입니다.">
+
+    <title>Eunjin Jang | Personal Portfolio</title>
+
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Decoration Grid & Gradients -->
+    <div class="bg-decorations">
+        <div class="glow-sphere glow-1"></div>
+        <div class="glow-sphere glow-2"></div>
+    </div>
+
+    <!-- Floating Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="logo" id="logo">
+                <span class="logo-dot"></span>Eunjin.J
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="테마 전환">
+                    <!-- Sun Icon (Active in Dark Mode) -->
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon (Active in Light Mode) -->
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="메뉴 열기">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section-padding scroll-reveal">
+            <div class="container hero-container">
+                <div class="hero-tag">Welcome to my space</div>
+                <h1 class="hero-title">
+                    Building <span class="gradient-text">Beautiful</span> & <br>
+                    <span class="gradient-text">Premium</span> Digital Experiences
+                </h1>
+                <p class="hero-subtitle">
+                    안녕하세요, 장은진입니다. 심플하고 감각적인 디자인과 세심하게 다듬어진 코드로 사용자에게 깊은 인상을 주는 인터페이스를 만듭니다.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <p class="about-description">
+                            사용하기 쉽고, 눈이 즐겁고, 코드마저 깨끗한 결과물을 지향합니다. 불필요한 장식은 걷어내고, 콘텐츠가 가장 돋보일 수 있는 미니멀한 레이아웃 속에서 섬세한 디테일로 완성도를 채워나갑니다.
+                        </p>
+                        <p class="about-description">
+                            성능 최적화와 직관적인 UX 구현에 관심이 많으며, 사용자가 마주하는 첫 프론트 화면부터 감동을 줄 수 있는 매끄러운 동작을 구현하는 것을 좋아합니다.
+                        </p>
+                        <div class="about-values">
+                            <div class="value-item">
+                                <span class="value-num">01</span>
+                                <div class="value-text">
+                                    <h4>Simplicity</h4>
+                                    <p>간결함 속에서 가장 큰 가치를 발견합니다.</p>
+                                </div>
+                            </div>
+                            <div class="value-item">
+                                <span class="value-num">02</span>
+                                <div class="value-text">
+                                    <h4>Quality</h4>
+                                    <p>픽셀 단위의 디자인 디테일과 완성도를 고집합니다.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-skills">
+                        <h3 class="skills-title">Core Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                </div>
+                                <h4>UI Architecture</h4>
+                                <p>HTML5, CSS3, Flexbox/Grid</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                </div>
+                                <h4>Interactivity</h4>
+                                <p>Modern JavaScript (ES6+), DOM</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                </div>
+                                <h4>Responsive Design</h4>
+                                <p>Mobile-first layouts & styling</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                                </div>
+                                <h4>Development Workflow</h4>
+                                <p>Git, GitHub, VS Code</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Selected Works</span>
+                    <h2 class="section-title">My Projects</h2>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card spotlight-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=800&fit=crop" alt="Aether UI Project">
+                            <span class="project-category">Design System</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Aether UI System</h3>
+                            <p class="project-desc">미니멀하면서도 직관적인 인터랙션을 제공하는 모던 다크 모드 디자인 시스템 및 컴포넌트 라이브러리입니다.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS Variables</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/eunjin7700" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="project-card spotlight-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&fit=crop" alt="Nova Analytics Project">
+                            <span class="project-category">Data Dashboard</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Nova Dashboard</h3>
+                            <p class="project-desc">복잡한 수치를 명확하게 전달하기 위한 고도로 다듬어진 데이터 시각화 웹 인터페이스입니다.</p>
+                            <div class="project-tags">
+                                <span class="tag">Semantic HTML</span>
+                                <span class="tag">Grid Layout</span>
+                                <span class="tag">SVG Animation</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/eunjin7700" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="project-card spotlight-card">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=800&fit=crop" alt="Zenith Platform Project">
+                            <span class="project-category">Minimalist Theme</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Zenith Reader</h3>
+                            <p class="project-desc">오롯이 글에만 집중할 수 있는 깔끔한 타이포그래피 기반의 작가용 블로그 테마 플랫폼입니다.</p>
+                            <div class="project-tags">
+                                <span class="tag">Typography</span>
+                                <span class="tag">Clean Code</span>
+                                <span class="tag">SEO Best</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/eunjin7700" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Get In Touch</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>함께 멋진 가치를 만들어봐요.</h3>
+                        <p class="contact-text">
+                            새로운 프로젝트 의뢰, 협업 제안, 혹은 단순한 커피 챗 등 어떤 이야기든 환영합니다. 메시지를 남겨주시면 빠르게 답장 드릴게요!
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div class="info">
+                                    <span>Mail Me</span>
+                                    <a href="mailto:eunjin7700@gmail.com">eunjin7700@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </div>
+                                <div class="info">
+                                    <span>Follow Me</span>
+                                    <a href="https://github.com/eunjin7700" target="_blank">github.com/eunjin7700</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container spotlight-card">
+                        <form id="contact-form" class="contact-form" autocomplete="off">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                <span>Send Message</span>
+                                <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="year">2026</span> Eunjin Jang. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/eunjin7700" target="_blank" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
